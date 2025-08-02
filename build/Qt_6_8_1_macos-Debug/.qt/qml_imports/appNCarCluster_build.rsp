@@ -1,0 +1,14 @@
+-rootPath
+/Users/thenaserov/NCarCluster
+-cmake-output
+-output-file
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/.qt/qml_imports/appNCarCluster_build.cmake
+-importPath
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/NCarCluster
+-importPath
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug
+-importPath
+/Users/thenaserov/Qt/6.8.1/macos/qml
+-qrcFiles
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/.qt/rcc/qmake_NCarCluster.qrc
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/.qt/rcc/appNCarCluster_raw_qml_0.qrc

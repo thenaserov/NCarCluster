@@ -1,0 +1,12 @@
+--bare
+-I
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug
+-I
+/Users/thenaserov/Qt/6.8.1/macos/qml
+--resource
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/.qt/rcc/qmake_NCarCluster.qrc
+--resource
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/.qt/rcc/appNCarCluster_raw_qml_0.qrc
+/Users/thenaserov/NCarCluster/Main.qml
+--json
+/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/appNCarCluster_qmllint.json

@@ -1,0 +1,5 @@
+module NCarCluster
+typeinfo appNCarCluster.qmltypes
+prefer :/qt/qml/NCarCluster/
+Main 1.0 Main.qml
+

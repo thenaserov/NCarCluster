@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/NCarCluster">/Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/NCarCluster</file>
+
+  </qresource>
+</RCC>

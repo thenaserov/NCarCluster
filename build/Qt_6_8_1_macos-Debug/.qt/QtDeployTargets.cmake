@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appNCarCluster_FILE /Users/thenaserov/NCarCluster/build/Qt_6_8_1_macos-Debug/appNCarCluster.app/Contents/MacOS/appNCarCluster)
+set(__QT_DEPLOY_TARGET_appNCarCluster_TYPE EXECUTABLE)
